@@ -1,0 +1,367 @@
+/* ============================= */
+/*        GLOBAL STYLES         */
+/* ============================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+p {
+  color: #fff;
+}
+
+/* ============================= */
+/*        NAVIGATION             */
+/* ============================= */
+
+nav,
+.nav-links {
+  display: flex;
+}
+
+nav {
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 5%;   /* 🔥 FIXED (was 10rem) */
+  position: sticky;
+  top: 0;
+  background: rgba(0, 0, 0, 0.95);
+  border-bottom: 1px solid #222;
+  z-index: 1000;
+}
+
+.nav-links {
+  gap: 2rem;
+  list-style: none;
+  font-size: 1.1rem;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+a:hover {
+  color: #ccc;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* ============================= */
+/*           SECTIONS            */
+/* ============================= */
+
+section {
+  padding-top: 4vh;
+  margin: 0 5%;   /* 🔥 FIXED */
+}
+
+/* ============================= */
+/*         PROFILE SECTION       */
+/* ============================= */
+
+#profile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5rem;
+  min-height: 90vh;
+}
+
+.section__pic-container {
+  height: 400px;
+  width: 400px;
+}
+
+.section__pic-container img {
+  width: 100%;
+  border-radius: 50%;
+  border: 3px solid #fff;
+}
+
+.section__text {
+  text-align: center;
+}
+
+.section__text__p2 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* ============================= */
+/*        SOCIAL ICONS           */
+/* ============================= */
+
+#socials-container {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.icon {
+  height: 2.2rem;
+  width: 2.2rem;
+  cursor: pointer;
+  filter: invert(1);
+  transition: 0.3s ease;
+}
+
+.icon:hover {
+  transform: scale(1.15);
+}
+
+/* ============================= */
+/*            BUTTONS            */
+/* ============================= */
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 2rem;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* ============================= */
+/*          ABOUT SECTION        */
+/* ============================= */
+
+.section-container {
+  display: flex;
+  gap: 4rem;
+  align-items: center;
+}
+
+.about-containers {
+  display: flex;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.details-container {
+  padding: 1.5rem;
+  flex: 1;
+  background: #111;
+  border-radius: 2rem;
+  border: 1px solid #333;
+  text-align: center;
+}
+
+/* ============================= */
+/*          SKILLS SECTION       */
+/* ============================= */
+
+.experience-details-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.article-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+article {
+  display: flex;
+  width: 12rem;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+/* ============================= */
+/*         PROJECT SECTION       */
+/* ============================= */
+
+#projects {
+  padding: 4rem 0;
+}
+
+.color-container {
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 2rem;
+  padding: 1.5rem;
+  transition: 0.3s ease;
+}
+
+.color-container:hover {
+  transform: translateY(-8px);
+  border-color: #fff;
+}
+
+.project-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 1rem;
+  border: 1px solid #fff;
+}
+
+/* ============================= */
+/*           CONTACT             */
+/* ============================= */
+
+#contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-info-upper-container {
+  display: flex;
+  border-radius: 2rem;
+  border: 1px solid #333;
+  background: #111;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+.contact-info-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem;
+}
+
+/* ============================= */
+/*            FOOTER             */
+/* ============================= */
+
+footer {
+  padding: 2rem 0;
+  text-align: center;
+  border-top: 1px solid #222;
+}
+
+/* ============================= */
+/*        RESPONSIVE DESIGN      */
+/* ============================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+  #profile {
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .section__pic-container {
+    width: 300px;
+    height: 300px;
+  }
+
+  .about-containers {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  nav {
+    padding: 1rem 4%;
+  }
+
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+    font-size: 0.9rem;
+  }
+
+  section {
+    margin: 0 4%;
+  }
+
+  #profile {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .section__pic-container {
+    width: 200px;
+    height: 200px;
+  }
+
+  .section-container,
+  .about-containers {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .details-container {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  article {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .contact-info-upper-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+  .title {
+    font-size: 1.8rem;
+  }
+
+  .section__text__p2 {
+    font-size: 1rem;
+  }
+
+  .nav-links {
+    font-size: 0.75rem;
+  }
+}

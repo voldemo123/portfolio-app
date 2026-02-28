@@ -1,0 +1,18 @@
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .experience-details-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  section {
+    padding: 60px 5%;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+}
